@@ -8,7 +8,7 @@ This website includes the following sections:
 - **Projects**: A detailed view of all training projects.
 - **About**: More about me and how to contact me.
 
----
+
 
 ## Technologies Used
 
@@ -17,5 +17,5 @@ This website includes the following sections:
 - Hosted via **GitHub Pages**
 
 
-- All project links are public and accessible through the Projects page.
-- This site was built as part of my summer training program.
+All project links are public and accessible through the Projects page.
+This site was built as part of my summer training program.
