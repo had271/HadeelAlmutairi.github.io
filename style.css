@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0e6ff;
+    color: hsl(150, 41%, 91%);
+  }
+  nav {
+    background-color: #3f2065;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  nav a {
+    color: #cbb9ff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+  header.profile-card {
+    background-color: #5a287d;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+  }
+  
+  .profile-header h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #cbb9ff;
+  }
+  
+  .tagline {
+    font-size: 16px;
+    margin: 10px 0;
+    color: #cbb9ff;
+  }
+  
+  .contact-links a {
+    margin: 0 10px;
+    color: #cbb9ff;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+  }
+  
+  .contact-links img {
+    vertical-align: middle;
+    margin-right: 5px;
+  }
+  
+  
+  main.content {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  
+  section {
+    margin-bottom: 40px;
+    background-color: #1a1f1a;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0, 255, 128, 0.1);
+  }
+  
+  section h2 {
+    color: #cbb9ff;
+    border-bottom: 2px solid #f3f6f3;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+  }
+  
+  .project {
+    margin-bottom: 20px;
+  }
+  
+  .project h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #e0f2e9;
+  }
+  
+  .project p {
+    margin: 5px 0 10px;
+    color: #d699ff;
+  }
+  
+  .project a {
+    color: #b366ff;
+    text-decoration: none;
+  }
+  
+  .project a:hover {
+    text-decoration: underline;
+  }
+
