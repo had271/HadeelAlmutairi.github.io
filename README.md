@@ -21,6 +21,7 @@ This website includes the following sections:
 -  Hosted via **GitHub Pages**
 
 
-
  All project links are public and accessible through the Projects page.  
  This site was built as part of my summer training program.
+ 
+ **To explore the Site:** [Click here to visit](https://had271.github.io/HadeelAlmutairi.github.io/)
